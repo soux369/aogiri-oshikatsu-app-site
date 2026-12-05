@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360"><rect width="640" height="360" fill="#101527"/>
+<g fill="none" stroke="#9fb6d9" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+<path d="M60 60 C200 110 440 110 580 60"/>
+<circle cx="150" cy="72" r="7" fill="#d9c98a" stroke="none"/><circle cx="250" cy="88" r="7" fill="#d9c98a" stroke="none"/><circle cx="350" cy="92" r="7" fill="#d9c98a" stroke="none"/><circle cx="450" cy="84" r="7" fill="#d9c98a" stroke="none"/><circle cx="540" cy="66" r="7" fill="#d9c98a" stroke="none"/>
+<path d="M120 268 H520 M170 268 V316 M470 268 V316"/>
+<circle cx="215" cy="168" r="30"/>
+<path d="M215 198 V252 M212 222 L262 240"/>
+<circle cx="425" cy="168" r="30"/>
+<path d="M425 198 V252 M428 222 L378 240"/>
+<path d="M282 236 h34 v18 a8 8 0 0 1 -8 8 h-18 a8 8 0 0 1 -8 -8 Z"/>
+<path d="M326 236 h34 v18 a8 8 0 0 1 -8 8 h-18 a8 8 0 0 1 -8 -8 Z"/>
+<path d="M296 224 c-4 -6 4 -8 0 -14 M342 224 c-4 -6 4 -8 0 -14" stroke-width="5"/>
+<path d="M90 139 Q91.98 148.02 101 150 Q91.98 151.98 90 161 Q88.02 151.98 79 150 Q88.02 148.02 90 139 Z" fill="#C9C7D6" stroke="none"/> <path d="M560 148 Q562.16 157.84 572 160 Q562.16 162.16 560 172 Q557.84 162.16 548 160 Q557.84 157.84 560 148 Z" fill="#C9C7D6" stroke="none"/>
+</g></svg>

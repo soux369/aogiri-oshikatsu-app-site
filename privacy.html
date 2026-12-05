@@ -1,136 +1,103 @@
 <!DOCTYPE html>
 <html lang="ja">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>プライバシーポリシー - Vべる</title>
-    <link rel="stylesheet" href="style.css">
-    
-    <!-- Favicon -->
-    <link rel="icon" type="image/png" href="images/icon.png">
-    
-    <!-- Google Fonts -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Outfit:wght@300;400;600;800;900&family=Noto+Sans+JP:wght@300;400;500;700;900&display=swap" rel="stylesheet">
-    
-    <!-- Font Awesome -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>プライバシーポリシー - Vべる</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="app.css?v=9">
 </head>
-
 <body>
+  <header class="site-head">
+    <div class="site-head-inner">
+      <a class="site-brand" href="index.html">
+        <img src="assets/icon.png" alt="Vべる" class="site-brand-icon">
+        <span>Vべる</span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">トップへ</a>
+      </nav>
+    </div>
+  </header>
 
-    <!-- Ambient Grid & Fluid Mesh Background -->
-    <div class="grid-overlay"></div>
-    <div class="mesh-glow mesh-glow-1"></div>
-    <div class="mesh-glow mesh-glow-2"></div>
-    <div class="mesh-glow mesh-glow-3"></div>
+  <main class="legal-main">
+    <div class="legal">
+      <h1>プライバシーポリシー</h1>
+      <p class="updated">最終更新日：2026年6月4日</p>
 
-    <!-- Navbar -->
-    <nav class="navbar">
-        <div class="container navbar-container">
-            <a href="index.html" class="logo">Vべる</a>
-            <ul class="nav-links">
-                <li><a href="index.html#download" class="nav-cta">無料ダウンロード</a></li>
-            </ul>
-        </div>
-    </nav>
+      <p>「Vべる（非公式）」（以下，「本アプリ」といいます。）は，本アプリが提供するサービス（以下，「本サービス」といいます。）におけるユーザーの情報の取扱いについて，以下のとおりプライバシーポリシー（以下，「本ポリシー」といいます。）を定めます。</p>
 
-    <!-- Header Section -->
-    <header class="policy-header">
-        <div class="container">
-            <h1>プライバシーポリシー</h1>
-            <p class="update-date" style="color: var(--accent-rose); margin-top: 10px; font-weight: 600;">最終更新日：2026年6月4日</p>
-        </div>
-    </header>
+      <section>
+        <h2>第1条（収集する情報および収集方法）</h2>
+        <p>本サービスにおいて，本アプリは以下の情報を取得する場合があります。</p>
+        <ul>
+          <li><strong>プッシュ通知トークン (Expo Push Token)</strong>: 利用者の端末へ配信通知を送信するために自動的に取得されます。これは特定の個人を識別する情報ではありません。</li>
+          <li><strong>端末情報およびログ情報</strong>: サービスの利用状況の確認，不具合の調査，利便性向上のため，OSのバージョン，端末モデル名，ログ情報などを取得する場合があります。</li>
+        </ul>
+      </section>
 
-    <!-- Main Content -->
-    <main class="policy-content container">
-        <p>「Vべる（非公式）」（以下，「本アプリ」といいます。）は，本アプリが提供するサービス（以下，「本サービス」といいます。）におけるユーザーの情報の取扱いについて，以下のとおりプライバシーポリシー（以下，「本ポリシー」といいます。）を定めます。</p>
+      <section>
+        <h2>第2条（情報を収集・利用する目的）</h2>
+        <p>取得した情報は，以下の目的で利用されます。</p>
+        <ul>
+          <li>本サービスによるプッシュ通知の配信，および通知設定の管理</li>
+          <li>利用状況の分析，改善および不具合の解決</li>
+          <li>利用者からのお問い合わせへの対応</li>
+        </ul>
+      </section>
 
-        <section>
-            <h3>第1条（収集する情報および収集方法）</h3>
-            <p>本サービスにおいて，本アプリは以下の情報を取得する場合があります。</p>
-            <ul>
-                <li><strong>プッシュ通知トークン (Expo Push Token)</strong>: 利用者の端末へ配信通知を送信するために自動的に取得されます。これは特定の個人を識別する情報ではありません。</li>
-                <li><strong>端末情報およびログ情報</strong>: サービスの利用状況の確認，不具合の調査，利便性向上のため，OSのバージョン，端末モデル名，ログ情報などを取得する場合があります。</li>
-            </ul>
-        </section>
+      <section>
+        <h2>第3条（YouTube Data API の利用について）</h2>
+        <p>本サービスは，配信情報の取得に YouTube Data API を使用しています。利用者は本アプリを利用することで，以下の事項に同意したものとみなされます。</p>
+        <ul>
+          <li>利用者は，YouTubeの利用規約（<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">https://www.youtube.com/t/terms</a>）に拘束されることに同意するものとします。</li>
+          <li>Googleによる情報の取り扱いについては，Googleプライバシーポリシー（<a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer">http://www.google.com/policies/privacy</a>）をご確認ください。</li>
+          <li>利用者は，Google セキュリティ設定ページ（<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">https://myaccount.google.com/permissions</a>）から，Googleアカウントを通じた本アプリのデータアクセス権限を管理・削除することができます。</li>
+        </ul>
+      </section>
 
-        <section>
-            <h3>第2条（情報を収集・利用する目的）</h3>
-            <p>取得した情報は，以下の目的で利用されます。</p>
-            <ul>
-                <li>本サービスによるプッシュ通知の配信，および通知設定の管理</li>
-                <li>利用状況の分析，改善および不具合の解決</li>
-                <li>利用者からのお問い合わせへの対応</li>
-            </ul>
-        </section>
+      <section>
+        <h2>第4条（個人情報の第三者提供）</h2>
+        <p>本アプリは，法令で認められる場合を除き，利用者の同意なく個人情報を第三者に提供することはありません。</p>
+      </section>
 
-        <section>
-            <h3>第3条（YouTube Data API の利用について）</h3>
-            <p>本サービスは，配信情報の取得に YouTube Data API を使用しています。利用者は本アプリを利用することで，以下の事項に同意したものとみなされます。</p>
-            <ul>
-                <li>利用者は，YouTubeの利用規約（<a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); text-decoration: underline;">https://www.youtube.com/t/terms</a>）に拘束されることに同意するものとします。</li>
-                <li>Googleによる情報の取り扱いについては，Googleプライバシーポリシー（<a href="http://www.google.com/policies/privacy" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); text-decoration: underline;">http://www.google.com/policies/privacy</a>）をご確認ください。</li>
-                <li>利用者は，Google セキュリティ設定ページ（<a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer" style="color: var(--accent-blue); text-decoration: underline;">https://myaccount.google.com/permissions</a>）から，Googleアカウントを通じた本アプリのデータアクセス権限を管理・削除することができます。</li>
-            </ul>
-        </section>
+      <section>
+        <h2>第5条（サードパーティサービスの利用）</h2>
+        <p>本サービスでは，情報の収集・配信のために以下のサービスを利用しています。各提供者のプライバシーポリシーについては以下をご確認ください。</p>
+        <ul>
+          <li>Expo (EAS): プッシュ通知配信基盤</li>
+          <li>YouTube Data API: 配信情報の取得</li>
+          <li>Google Forms: お問い合わせ窓口</li>
+        </ul>
+      </section>
 
-        <section>
-            <h3>第4条（個人情報の第三者提供）</h3>
-            <p>本アプリは，法令で認められる場合を除き，利用者の同意なく個人情報を第三者に提供することはありません。</p>
-        </section>
+      <section>
+        <h2>第6条（プライバシーポリシーの変更）</h2>
+        <p>本アプリは，必要に応じて本ポリシーを変更することがあります。変更した場合には，本ページにて通知し，掲載した時点より効力を生じるものとします。</p>
+      </section>
 
-        <section>
-            <h3>第5条（サードパーティサービスの利用）</h3>
-            <p>本サービスでは，情報の収集・配信のために以下のサービスを利用しています。各提供者のプライバシーポリシーについては以下をご確認ください。</p>
-            <ul>
-                <li>Expo (EAS): プッシュ通知配信基盤</li>
-                <li>YouTube Data API: 配信情報の取得</li>
-                <li>Google Forms: お問い合わせ窓口</li>
-            </ul>
-        </section>
+      <section>
+        <h2>第7条（お問い合わせ窓口）</h2>
+        <p>本ポリシーに関するご質問や，利用者情報の取り扱いに関するお問い合わせは，以下のフォームよりお願いいたします。</p>
+        <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSc5w3t4XtqG7V3mVwvk8U7mFK-iJGW5YQdQvmb0PuOJAYy1Kw/viewform?usp=sharing&ouid=105300214912419835222" target="_blank" rel="noopener noreferrer">お問い合わせフォーム</a></p>
+      </section>
+    </div>
+  </main>
 
-        <section>
-            <h3>第6条（プライバシーポリシーの変更）</h3>
-            <p>本アプリは，必要に応じて本ポリシーを変更することがあります。変更した場合には，本ページにて通知し，掲載した時点より効力を生じるものとします。</p>
-        </section>
-
-        <section>
-            <h3>第7条（お問い合わせ窓口）</h3>
-            <p>本ポリシーに関するご質問や，利用者情報の取り扱いに関するお問い合わせは，以下のフォームよりお願いいたします。</p>
-            <p><a href="https://docs.google.com/forms/d/e/1FAIpQLSc5w3t4XtqG7V3mVwvk8U7mFK-iJGW5YQdQvmb0PuOJAYy1Kw/viewform?usp=sharing&ouid=105300214912419835222" target="_blank" rel="noopener noreferrer" style="color: var(--accent-rose); text-decoration: underline; font-weight: bold;">お問い合わせフォーム</a></p>
-        </section>
-
-        <div class="policy-footer">
-            <a href="index.html" class="nav-cta" style="display: inline-block; text-align: center;">トップページに戻る</a>
-        </div>
-    </main>
-
-    <!-- Footer -->
-    <footer>
-        <div class="container footer-container">
-            <div class="footer-left">
-                <h3>Vべる</h3>
-                <p>&copy; 2026 Vべる</p>
-            </div>
-            <div class="footer-center">
-                <p class="disclaimer">※本アプリおよびウェブサイトはファン有志による非公式応援プロジェクトです。各VTuber事務所および公式とは一切関係ありません。</p>
-                <div class="powered-youtube">
-                    Powered by YouTube Data API
-                </div>
-            </div>
-            <div class="footer-right">
-                <ul class="footer-links">
-                    <li><a href="privacy.html">プライバシーポリシー</a></li>
-                    <li><a href="https://docs.google.com/forms/d/e/1FAIpQLSc5w3t4XtqG7V3mVwvk8U7mFK-iJGW5YQdQvmb0PuOJAYy1Kw/viewform?usp=sharing&ouid=105300214912419835222" target="_blank" rel="noopener noreferrer">お問い合わせ</a></li>
-                </ul>
-            </div>
-        </div>
-    </footer>
-
+  <footer class="night-band">
+    <div class="night-foot">
+      <div class="night-foot-inner">
+        <a class="night-brand" href="https://yuechan.moe" target="_blank" rel="noopener noreferrer">
+          <img src="favicon.svg" alt="">
+          <span class="house-name">yuechan.moe</span>
+        </a>
+        <a href="privacy.html">プライバシーポリシー</a>
+        <a href="https://docs.google.com/forms/d/e/1FAIpQLSc5w3t4XtqG7V3mVwvk8U7mFK-iJGW5YQdQvmb0PuOJAYy1Kw/viewform" target="_blank" rel="noopener noreferrer">サポート</a>
+        <span class="night-spacer"></span>
+        <span class="night-copy">© 2026 Vべる</span>
+      </div>
+      <p class="night-disclaimer">※本アプリおよびウェブサイトはファン有志による非公式応援プロジェクトです。各 VTuber 事務所および公式とは一切関係ありません。</p>
+    </div>
+  </footer>
 </body>
-
 </html>
